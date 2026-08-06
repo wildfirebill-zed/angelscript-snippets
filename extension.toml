@@ -1,0 +1,8 @@
+id = "angelscript-snippets"
+name = "AngelScript Snippets"
+version = "0.0.1"
+schema_version = 1
+authors = ["Wildfirebill"]
+description = "Snippets for AngelScript."
+repository = "https://github.com/example/angelscript-snippets"
+snippets = ['./snippets/angelscript.json']
